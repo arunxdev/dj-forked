@@ -8,6 +8,7 @@
 
 DJ is a VS Code extension that revolutionizes dbt development through a structured, JSON-first approach. Define your dbt models and sources as validated `.model.json` and `.source.json` files that automatically generate corresponding SQL and YAML configurations.
 
+
 ## Interactive Development Experience
 
 - **Visual Model Builder** - Interactive node-based canvas for creating models visually
